@@ -8,19 +8,11 @@ Aplikasi website sekolah berbasis Laravel yang menampilkan informasi kegiatan se
   <img src="https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite">
 </p>
 
-## 📋 Daftar Isi
+## Hasil Screenshoot 
+<img width="1440" height="900" alt="Screenshot 2025-10-24 at 14 22 21" src="https://github.com/user-attachments/assets/9a786727-0ad2-462e-a948-3494016ab70c" />
+<img width="1440" height="900" alt="Screenshot 2025-10-24 at 14 21 12" src="https://github.com/user-attachments/assets/c93fac2f-0a5b-439d-b91e-68fb41af6bf3" />
+<img width="1440" height="900" alt="Screenshot 2025-10-24 at 14 32 41" src="https://github.com/user-attachments/assets/a4a146e0-e67f-4a88-b728-f3cda6f84fe8" />
 
-- [Tentang Aplikasi](#-tentang-aplikasi)
-- [Fitur Utama](#-fitur-utama)
-- [Tech Stack](#-tech-stack)
-- [Persyaratan Sistem](#-persyaratan-sistem)
-- [Instalasi](#-instalasi)
-- [Penggunaan](#-penggunaan)
-- [Struktur Database](#-struktur-database)
-- [Struktur Project](#-struktur-project)
-- [Pengembangan](#-pengembangan)
-- [Testing](#-testing)
-- [Lisensi](#-lisensi)
 
 ## 🎯 Tentang Aplikasi
 
